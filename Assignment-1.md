@@ -1,8 +1,10 @@
 ## Objective
 
-Estimated duration:
+Estimated duration: 10+ hours total
 
 ## Progress
+
+Scanned for datasets from GEO. I had a shortlist of a bunch of datasets from my lab in the past, but I don't think they are very applicable to this course as they contain methylation data rather than transcriptomic, and most are cancerous. scRNAseq is also very popular, but those aren't valid selections either. I'm looking for human transcriptome series related to SARS-CoV-2, but they may be scRNAseq or too recent to have a publication.
 
 ## Results
 
