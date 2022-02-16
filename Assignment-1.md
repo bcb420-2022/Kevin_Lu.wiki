@@ -10,6 +10,12 @@ I had selected [GSE181005](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GS
 
 Though the latter does not have a raw counts matrix file, it can easily be constructed from the supplementary tarball, which placed the counts into one file per sample for some reason.
 
+Once the matrix was constructed, proceeding with normalization was largely straightforward. However, I ran very close to time at the end. I should manage my time and various commitments better, as the final effort here lacks polish.
+
 ## Results
 
+https://github.com/bcb420-2022/Kevin_Lu/blob/main/A1.Rmd
+
 ## Conclusion and outlook
+
+I will assign more focused time to assignments in this course ahead of the deadline. If permitted, I would amend the notebook to define functions so the plotting code could be reused for before and after normalization.
