@@ -22,6 +22,8 @@ Selected the [UCSC Genome Browser Project](https://genome.ucsc.edu/). Now answer
 
 ### What sort of data is it? What sort of information does it offer us?
 
+The [UCSC Genome Browser Project](https://genome.ucsc.edu/) hosts a wide variety of primarily genomic data. We can obtain the DNA sequence, chromosome number, and position for a gene from a number of genome assembles for model species, including humans. We can also pull [variant annotations](https://genome.ucsc.edu/cgi-bin/hgVai) to predict functional effects of those mutations.
+
 ### When and where was it published? Was it published?
 
 ### Is this annotation set updated regularly or is it a static source?
