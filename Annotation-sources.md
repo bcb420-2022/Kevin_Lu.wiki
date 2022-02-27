@@ -26,13 +26,26 @@ The [UCSC Genome Browser Project](https://genome.ucsc.edu/) hosts a wide variety
 
 ### When and where was it published? Was it published?
 
+According to the [project's own history](https://genome.ucsc.edu/goldenPath/history.html), it was first informally published on the web in 2000 as part of the International Human Genome Project. That paper was formally published the year after. The project has continued to publish papers, including most recently this year, ["Variant interpretation: UCSC Genome Browser Recommended Track Sets"](https://onlinelibrary.wiley.com/doi/10.1002/humu.24335).
+
 ### Is this annotation set updated regularly or is it a static source?
+
+According to the FAQ, downloads are updated nightly. Mirrors may update at a slower, weekly pace.
 
 ### Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 
+Link on the web: https://genome.ucsc.edu/
+
 ### How is the data formatted and released? Does it exist in some sort of standard file format?
+
+A wide variety of access methods including through the Genome Browser, direct download, FTP, REST APIs, MySQL access, etc. are available. For sequencing data, we can download gzipped FASTA and 2bit files. We can also provide variant calls through VCFs and get tab-delimited or HTML predictions that are comparable to Ensembl's tools.
 
 ### What identifiers are associated with these annotations?
 
+- Gene symbols
+- Ensembl IDs
+- RefSeq IDs
 
 ## Conclusion and outlook
+
+Successful 🎉 
