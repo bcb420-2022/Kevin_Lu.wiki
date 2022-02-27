@@ -16,6 +16,21 @@ Estimated duration: 2 hours total
 
 ## Progress
 
+Selected the [UCSC Genome Browser Project](https://genome.ucsc.edu/). Now answering questions. Also working through [GForm](https://docs.google.com/forms/d/e/1FAIpQLSe9qUgDCKK1eVf84YB106l2orWTgUMEImpsZEqjU_5Ie8kRnQ/viewform)
+
 ## Results
+
+### What sort of data is it? What sort of information does it offer us?
+
+### When and where was it published? Was it published?
+
+### Is this annotation set updated regularly or is it a static source?
+
+### Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
+### How is the data formatted and released? Does it exist in some sort of standard file format?
+
+### What identifiers are associated with these annotations?
+
 
 ## Conclusion and outlook
