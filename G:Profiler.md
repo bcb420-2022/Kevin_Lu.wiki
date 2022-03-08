@@ -26,6 +26,12 @@ Estimated duration: 2 hours total
 
 ### What is the top term returned in each data source?
 
+**Reactome:** Immune System (REAC:R-HSA-168256), <i>p<sub>adj</sub> = 6.800 &times; 10<sup>-78</sup></i>
+
+**GO biological process:** immune system process (GO:0002376) AND immune system (GO:0006955), tied <i>p<sub>adj</sub> = 7.171 &times; 10<sup>-150</sup></i>
+
+**WikiPathways:** TYROBP causal network in microglia (WP:WP3945) AND Allograft Rejection (WP:WP2328), tied <i>p<sub>adj</sub> = 1.161 &times; 10<sup>-20</sup></i>
+
 ### How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
 ### How many genes from our query are found in the above genesets?
