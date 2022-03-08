@@ -52,10 +52,10 @@ TYROBP causal network in microglia (WP:WP3945) | 27
 
 Yes for Reactome and GO biological pathways only.
 
-source | term | p<sub>adj</sub> | T | T &cap; Q
---- | --- | --- | --- | ---
-GO:BP | antigen processing and presentation (GO:0019882) | 3.764 &times; 10<sup>-39</sup> | 127 | 43
-REAC | Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933) | 1.150 &times; 10<sup>-27</sup> | 181 | 46 
+term | p<sub>adj</sub> | T | T &cap; Q
+--- | --- | --- | ---
+antigen processing and presentation (GO:0019882) | 3.764 &times; 10<sup>-39</sup> | 127 | 43
+Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933) | 1.150 &times; 10<sup>-27</sup> | 181 | 46 
 
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
