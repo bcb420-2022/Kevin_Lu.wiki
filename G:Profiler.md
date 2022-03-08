@@ -21,6 +21,7 @@ Estimated duration: 2 hours total
 
 ## Progress
 
+Got most done before class by following the steps. Amended the last two a bit based on class discussion.
 
 ## Results
 
@@ -69,3 +70,6 @@ Surprisingly none in the top. When the full results are pulled, they are heat-re
 
 ## Conclusion and outlook
 
+Success :tada:
+
+Feel more prepared for the assignment.
