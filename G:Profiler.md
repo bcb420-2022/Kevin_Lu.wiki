@@ -59,6 +59,8 @@ Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R
 
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
+Related to lymphocytes, particularly T cells, if looking at the top few for all three sources
+
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
 ## Conclusion and outlook
