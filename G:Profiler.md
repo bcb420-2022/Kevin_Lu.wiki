@@ -61,9 +61,11 @@ Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R
 
 Related to lymphocytes, particularly T cells, if looking at the top few for all three sources
 
+i.e. immune system
+
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
-Surprisingly no
+Surprisingly none in the top. When the full results are pulled, they are heat-related pathways
 
 ## Conclusion and outlook
 
