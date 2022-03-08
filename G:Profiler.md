@@ -50,6 +50,13 @@ TYROBP causal network in microglia (WP:WP3945) | 27
 
 ### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
+Yes for Reactome and GO biological pathways only.
+
+source | term | p<sub>adj</sub> | T | T &cap; Q
+--- | --- | --- | --- | ---
+GO:BP | antigen processing and presentation (GO:0019882) | 3.764 &times; 10<sup>-39</sup> | 127 | 43
+REAC | Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933) | 1.150 &times; 10<sup>-27</sup> | 181 | 46 
+
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
