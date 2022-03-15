@@ -28,6 +28,8 @@ Differential expression analysis is done, though it is odd that none pass correc
 
 Added an introduction to the dataset in question with the authors' own experimental design figure.
 
+Plots are done and I'm relieved to see that the groups are indeed clustering, which is a good sign. Not super confident on the MA plot of genes of interest.
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
