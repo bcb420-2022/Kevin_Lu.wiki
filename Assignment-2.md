@@ -10,6 +10,18 @@ I start out with the report structure so I don't miss any details at the end. I 
 
 Due to the formatting issues from A1, I combined the important preprocessing code from A1 in one block that has all output suppressed. This is still only run once to speed up knitting and saved to disk.
 
+Tried to do an initial heatmap after `t(scale(t(` to do row normalization, but it resulted in
+```
+Set `ht_opt$message = FALSE` to turn off this message.
+Error in hclust(get_dist(submat, distance), method = method) : 
+  NA/NaN/Inf in foreign function call (arg 10)
+```
+even though 
+```
+> any(is.na(t(scale(t(normalized_counts)))))
+[1] FALSE
+```
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
