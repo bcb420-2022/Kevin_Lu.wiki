@@ -26,6 +26,8 @@ even though
 
 Differential expression analysis is done, though it is odd that none pass correction.
 
+Added an introduction to the dataset in question with the authors' own experimental design figure.
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
