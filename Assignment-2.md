@@ -24,6 +24,8 @@ even though
 [1] FALSE
 ```
 
+Differential expression analysis is done, though it is odd that none pass correction.
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
