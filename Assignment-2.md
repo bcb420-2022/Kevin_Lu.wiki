@@ -20,6 +20,8 @@ even though
 ```
 > any(is.na(t(scale(t(normalized_counts)))))
 [1] FALSE
+> any(is.infinite(t(scale(t(normalized_counts)))))
+[1] FALSE
 ```
 
 ## Results
