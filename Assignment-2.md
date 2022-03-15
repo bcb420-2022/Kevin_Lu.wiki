@@ -8,6 +8,8 @@ I fixed the `saveRDS` error in A1; the version in my markdown was missing the ob
 
 I start out with the report structure so I don't miss any details at the end. I also add a GitHub Actions workflow to automatically run the knit command from Quercus just to be very confident that it will work for somebody else this time.
 
+Due to the formatting issues from A1, I combined the important preprocessing code from A1 in one block that has all output suppressed. This is still only run once to speed up knitting and saved to disk.
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
