@@ -30,6 +30,13 @@ Added an introduction to the dataset in question with the authors' own experimen
 
 Plots are done and I'm relieved to see that the groups are indeed clustering, which is a good sign. Not super confident on the MA plot of genes of interest.
 
+I think due to spending too much time messing around plots at the start and end, I've run a bit short on time for overrepresentation analysis and interpretation. Let's go with g:Profiler for familiarity and speed and run the query in the browser as I am limited on time to do it in R.
+
+I print out the lists with R and paste the lists into the browser, describing my methodology for reproducibility. Thankfully, the results are expected. Most exciting are the "response to virus" hits from the upregulated list, and lower down on the list of results from WikiPathways, I actually got a hit related to SARS-CoV-2! This isn't the top hit though, so it's not going in the report per methodology, though it might if the query was done in R.
+
+This matches the authors, who say it's a typical antiviral and profibrotic response, which makes for easy interpretation, though I'm short on time to go hunting for other literature on these pathways.
+
+
 ## Results
 
 https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
