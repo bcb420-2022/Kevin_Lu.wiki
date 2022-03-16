@@ -36,11 +36,15 @@ I print out the lists with R and paste the lists into the browser, describing my
 
 This matches the authors, who say it's a typical antiviral and profibrotic response, which makes for easy interpretation, though I'm short on time to go hunting for other literature on these pathways.
 
-
 ## Results
 
-https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
+See the document: https://github.com/bcb420-2022/Kevin_Lu/blob/main/A2_Kevin_Lu.Rmd
+
+It seems like the GitHub Actions workflow was inconsistent on whether it could download the figure from PubMed. This is _probably_ a problem with PubMed; maybe too many bad actors use GitHub Actions and thus got the IP range rate-limited?
 
 ## Conclusion and outlook
+
+A little tired, but somewhat rewarding! I should fix my schedule a bit so I'm more satisfied with the final product. I should also look into how to add additional references that aren't BibTeX when I'm using BibTeX, since all I could do for this assignment was add the preformatted citations before the generated ones.
+
 
 
