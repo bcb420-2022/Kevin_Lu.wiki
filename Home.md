@@ -7,3 +7,4 @@ Welcome to Kevin Lu's BCB420 course journal!
 1. [Annotation sources](/bcb420-2022/Kevin_Lu/wiki/Annotation-sources)
 1. [G:Profiler](/bcb420-2022/Kevin_Lu/wiki/G:Profiler)
 1. [Assignment 2](/bcb420-2022/Kevin_Lu/wiki/Assignment-2)
+1. [GSEA](/bcb420-2022/Kevin_Lu/wiki/GSEA)
