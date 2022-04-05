@@ -20,6 +20,10 @@ RNG setting did not affect the above.
 
 Failed to change Cytoscape working directory in Windows. Moved files to a directory on the Windows side and used absolute paths in the command line. Found numbers by analyzing enrichment map as undirected graph.
 
+Cytoscape manual spreading and labelling clusters for theming went really well.
+
+Dark matter analysis proves troublesome.
+
 ## Results
 
 ## Conclusion and outlook
