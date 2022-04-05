@@ -22,7 +22,7 @@ Failed to change Cytoscape working directory in Windows. Moved files to a direct
 
 Cytoscape manual spreading and labelling clusters for theming went really well.
 
-Dark matter analysis proves troublesome.
+Dark matter analysis proves troublesome. But I've figured out the heatmaps since they're analogous to the heatmaps from last time.
 
 ## Results
 
