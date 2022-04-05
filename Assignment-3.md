@@ -10,6 +10,14 @@ Frustratingly, `risserlin/em_base_image:version_with_bioc_3_13` seems to have an
 
 Downloaded https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt (April 1 release)
 
+Several bad attempts at GSEA
+- `./gsea-cli.sh GSEA` is the wrong command, should be `GSEAPreRanked`
+- Ensembl IDs do not work as they don't match the gmt with HGNC IDs; result set will be empty
+- must drop rows for missing HGNC IDs as they can't be matched. GSEA will actually interpret such a line as having only 1 column
+- using a not-meaningful value for rank; should be `log10(PvValue) * sign(logFC)`
+
+RNG setting did not affect the above.
+
 ## Results
 
 ## Conclusion and outlook
