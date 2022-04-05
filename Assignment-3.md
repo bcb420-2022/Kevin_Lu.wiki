@@ -18,6 +18,8 @@ Several bad attempts at GSEA
 
 RNG setting did not affect the above.
 
+Failed to change Cytoscape working directory in Windows. Moved files to a directory on the Windows side and used absolute paths in the command line. Found numbers by analyzing enrichment map as undirected graph.
+
 ## Results
 
 ## Conclusion and outlook
