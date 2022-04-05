@@ -22,6 +22,10 @@ and answer the following questions in your journal:
 
 ## Progress
 
+```bash
+./gsea-cli.sh GSEAPreRanked -gmx ../projects/Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt -rnk ../projects/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label Homework  -plot_top_x 20 -rnd_seed 12345  -set_max 200 -set_min 15 -zip_report false -out ../projects/ > ../projects/gsea_output.txt
+```
+
 ## Results
 
 ## Conclusion and outlook
