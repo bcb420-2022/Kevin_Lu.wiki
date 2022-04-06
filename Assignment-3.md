@@ -44,6 +44,10 @@ With the plots fixed though, that's the final submission, for real, before furth
 
 ## Results
 
+https://github.com/bcb420-2022/Kevin_Lu/blob/main/A3_Kevin_Lu.Rmd
+
+Submitted late
+
 ## Conclusion and outlook
 
 GitHub Pages would be nice for future years with all the HTMLs in repositories. Hopefully I do better on this assignment.
