@@ -30,5 +30,5 @@ Now that the code and diagramming is done, all that remains is to write and form
 
 ## Conclusion and outlook
 
-
+GitHub Pages would be nice for future years with all the HTMLs in repositories.
 
