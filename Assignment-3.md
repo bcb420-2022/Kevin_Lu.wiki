@@ -36,9 +36,15 @@ I need to recreate some Cytoscape plots as I misinterpreted the sequence of step
 
 Done interpretation write-up. Thankfully finding additional literature this time was easy because the results were expected. We already know the spike protein induces an immune response prior to COVID-19 thanks to SARS, and everybody knows now that the mRNA vaccines target it.
 
+The next morning I reached out to the professor for guidance on the Cytospace plots. I was able to confirm the above sequence of steps and fix the enrichment maps. Before, I wasn't sure how to collapse to just the clusters, but her response was helpful.
+
+Unfortunately, manually readjusting the nodes to not have their labels overlap takes quite some time. Maybe there is some way to automatically do it that I missed for future use... This also means the original manual adjusting I did was a waste of time, since the map had yet to be annotated with clusters.
+
+With the plots fixed though, that's the final submission, for real, before further late penalties apply.
+
 ## Results
 
 ## Conclusion and outlook
 
-GitHub Pages would be nice for future years with all the HTMLs in repositories.
+GitHub Pages would be nice for future years with all the HTMLs in repositories. Hopefully I do better on this assignment.
 
