@@ -26,6 +26,8 @@ Dark matter analysis proves troublesome. But I've figured out the heatmaps since
 
 Now that the code and diagramming is done, all that remains is to write and format and pull the desktop Cytoscape stuff over into the notebook.
 
+Done write-up for GSEA.
+
 ## Results
 
 ## Conclusion and outlook
