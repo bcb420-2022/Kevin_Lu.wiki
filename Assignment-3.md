@@ -34,6 +34,7 @@ I need to recreate some Cytoscape plots as I misinterpreted the sequence of step
 - publication ready by spreading
 - collapse to just the clusters
 
+Done interpretation write-up. Thankfully finding additional literature this time was easy because the results were expected.
 
 ## Results
 
