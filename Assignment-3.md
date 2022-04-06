@@ -24,6 +24,8 @@ Cytoscape manual spreading and labelling clusters for theming went really well.
 
 Dark matter analysis proves troublesome. But I've figured out the heatmaps since they're analogous to the heatmaps from last time.
 
+Now that the code and diagramming is done, all that remains is to write and format and pull the desktop Cytoscape stuff over into the notebook.
+
 ## Results
 
 ## Conclusion and outlook
