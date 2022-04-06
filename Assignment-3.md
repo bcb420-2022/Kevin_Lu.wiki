@@ -28,6 +28,13 @@ Now that the code and diagramming is done, all that remains is to write and form
 
 Done write-up for GSEA.
 
+I need to recreate some Cytoscape plots as I misinterpreted the sequence of steps. It should be:
+- initial
+- annotated with clusters
+- publication ready by spreading
+- collapse to just the clusters
+
+
 ## Results
 
 ## Conclusion and outlook
