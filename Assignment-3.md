@@ -34,7 +34,7 @@ I need to recreate some Cytoscape plots as I misinterpreted the sequence of step
 - publication ready by spreading
 - collapse to just the clusters
 
-Done interpretation write-up. Thankfully finding additional literature this time was easy because the results were expected.
+Done interpretation write-up. Thankfully finding additional literature this time was easy because the results were expected. We already know the spike protein induces an immune response prior to COVID-19 thanks to SARS, and everybody knows now that the mRNA vaccines target it.
 
 ## Results
 
