@@ -49,14 +49,14 @@ This runs pretty quickly. Looking at the results in the browser...
 
 1. We set upper and lower limits on the gene set size so our results are not distorted by not-well annotated genes and also genes that are annotated for just about everything and aren't necessarily unique to our experiment. We try with permutations to improve the significance estimates of GSEA by having more samples to compare phenotypes.
 1. Mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
-   - FDR pvalue: 0.000
+   - pvalue: 0.000
    - FDR qval: 0.000
    - ES: 0.86
    - NES: 2.54
    - genes in leading edge: 145
    - top gene: [FBN1](https://ensembl.org/Search/Results?q=FBN1)
   Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
-   - FDR pvalue: 0.000
+   - pvalue: 0.000
    - FDR qval: 0.000
    - ES: -0.86
    - NES: -2.91
