@@ -22,7 +22,7 @@ and answer the following questions in your journal:
 
 ## Progress
 
-This is also noted in Assignment 3, but I had stability issues with the Docker image containing GSEA 4.1, so I used a shell instead.
+This is also noted in [Assignment 3]](/bcb420-2022/Kevin_Lu/wiki/Assignment-3), but I had stability issues with the Docker image containing GSEA 4.1, so I used a shell instead.
 After downloading `Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt` from the Bader lab (also used for the assignment), I created a shell inside the container, switched to the GSEA directory, and ran the following command.
 
 ```bash
@@ -54,14 +54,14 @@ This runs pretty quickly. Looking at the results in the browser...
    - ES: 0.86
    - NES: 2.54
    - genes in leading edge: 145
-   - top gene: FBN1
+   - top gene: [FBN1](https://ensembl.org/Search/Results?q=FBN1)
   Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
    - FDR pvalue: 0.000
    - FDR qval: 0.000
    - ES: -0.86
    - NES: -2.91
    - genes in leading edge: 80
-   - top gene: PROCR
+   - top gene: [PROCR](https://ensembl.org/Search/Results?q=PROCR)
 
 ## Conclusion and outlook
 
