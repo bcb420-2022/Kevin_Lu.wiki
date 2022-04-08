@@ -22,6 +22,9 @@ and answer the following questions in your journal:
 
 ## Progress
 
+This is also noted in Assignment 3, but I had stability issues with the Docker image containing GSEA 4.1, so I used a shell instead.
+After downloading `Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt` from the Bader lab (also used for the assignment), I created a shell inside the container, switched to the GSEA directory, and ran the following command.
+
 ```bash
 ./gsea-cli.sh GSEAPreRanked -gmx ../projects/Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt -rnk ../projects/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label Homework  -plot_top_x 20 -rnd_seed 12345  -set_max 200 -set_min 15 -zip_report false -out ../projects/ > ../projects/gsea_output.txt
 ```
