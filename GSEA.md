@@ -48,7 +48,8 @@ This runs pretty quickly. Looking at the results in the browser...
 ## Results
 
 1. We set upper and lower limits on the gene set size so our results are not distorted by not-well annotated genes and also genes that are annotated for just about everything and aren't necessarily unique to our experiment. We try with permutations to improve the significance estimates of GSEA by having more samples to compare phenotypes.
-1. Mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+1. 
+  Mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
    - pvalue: 0.000
    - FDR qval: 0.000
    - ES: 0.86
