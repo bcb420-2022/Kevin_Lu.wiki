@@ -29,6 +29,27 @@ After downloading `Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt` fr
 ./gsea-cli.sh GSEAPreRanked -gmx ../projects/Human_GOBP_AllPathways_no_GO_iea_April_01_2022_symbol.gmt -rnk ../projects/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label Homework  -plot_top_x 20 -rnd_seed 12345  -set_max 200 -set_min 15 -zip_report false -out ../projects/ > ../projects/gsea_output.txt
 ```
 
+This runs pretty quickly. Looking at the results in the browser...
+
+- 3014 / 5313 gene sets are upregulated in phenotype na_pos
+- 1465 gene sets are significant at FDR < 25%
+- 801 gene sets are significantly enriched at nominal pvalue < 1%
+- 1153 gene sets are significantly enriched at nominal pvalue < 5%
+
+- 2299 / 5313 gene sets are upregulated in phenotype na_neg
+- 1282 gene sets are significantly enriched at FDR < 25%
+- 705 gene sets are significantly enriched at nominal pvalue < 1%
+- 1006 gene sets are significantly enriched at nominal pvalue < 5%
+
+- The dataset has 15194 features (genes)
+- Gene set size filters (min=15, max=200) resulted in filtering out 13223 / 18536 gene sets
+- The remaining 5313 gene sets were used in the analysis
+
 ## Results
 
+1. We set upper and lower limits on the gene set size so our results are not distorted by not-well annotated genes and also genes that are annotated for just about everything and aren't necessarily unique to our experiment. We try with permutations to improve the significance estimates of GSEA by having more samples to compare phenotypes.
+1. 
+
 ## Conclusion and outlook
+
+I should have done this earlier instead of at the same time as Assignment 3. It would have really paved the way for the first portion of the assignment.
