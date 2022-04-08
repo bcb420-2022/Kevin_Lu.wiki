@@ -14,11 +14,11 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 
 and answer the following questions in your journal:
 
-    Explain the reasons for using each of the above parameters.
-    What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-        What is its pvalue, ES, NES and FDR associated with it.
-        How many genes in its leading edge?
-        What is the top gene associated with this geneset.
+1. Explain the reasons for using each of the above parameters.
+1. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+   1. What is its pvalue, ES, NES and FDR associated with it.
+   1. How many genes in its leading edge?
+   1. What is the top gene associated with this geneset.
 
 ## Progress
 
